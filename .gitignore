@@ -1,0 +1,17 @@
+Operating System Files
+.DS_Store Thumbs.db
+
+Editor Files
+.vscode/ .idea/ *.sublime-project *.sublime-workspace
+
+Logs
+.log npm-debug.log
+
+Dependencies (if you add npm later)
+node_modules/
+
+Build outputs (if you add a build process later)
+dist/ build/
+
+Environment variables
+.env .env.local
